@@ -12,6 +12,7 @@
 - [Environnements techniques](Environnements-techniques)
 - [API](API)
 - [ETL](ETL)
+- [ML](ML)
 - [Frontend](Frontend)
 - [Infrastructure](Infrastructure)
 
