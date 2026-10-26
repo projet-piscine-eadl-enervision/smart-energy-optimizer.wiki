@@ -21,7 +21,6 @@
 - [Analyse API Mock](Analyse-API-Mock)
 - [Données et DVC](Données-et-DVC)
 - [Migrations de la base](Migrations-de-la-base)
-- [Schéma et données de développement du ML](Schéma-et-données-de-développement-du-ML)
 
 **Exploitation**
 
