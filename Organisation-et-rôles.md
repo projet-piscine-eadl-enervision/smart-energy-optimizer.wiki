@@ -10,7 +10,7 @@
 - Tech Lead : Antoine
 - Cloud/DevOps : Léa, Flavie
 - Data & IA : Antoine, Carole, Flavie & Naycen
-- Fullstack Dev : Antoine, Carole, Flavie & Naycen
+- Fullstack Dev : Antoine, Carole, Flavie, Léa & Naycen
 
 ## b. Matrice RACI
 
