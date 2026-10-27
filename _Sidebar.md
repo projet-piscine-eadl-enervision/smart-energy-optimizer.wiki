@@ -26,6 +26,8 @@
 **Exploitation**
 
 - [Déploiement du staging](Déploiement-du-staging)
+- [Supervision du staging](Supervision-du-staging)
+- [Supervision de la production](Supervision-de-la-production)
 - [Mise en production](Mise-en-production)
 - [Poste AWS](Poste-AWS)
 - [Terraform AWS](Terraform-AWS)
