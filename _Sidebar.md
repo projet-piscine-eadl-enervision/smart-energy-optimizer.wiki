@@ -39,6 +39,7 @@
 - [Sécurité](Sécurité)
 - [Rapport de sécurisation](Rapport-de-sécurisation)
 - [Qualité et sécurité de la CI](Qualité-et-sécurité-de-la-CI)
+- [Tests](Tests)
 - [Audit du dépôt](Audit-du-dépôt)
 
 **Ressources**
