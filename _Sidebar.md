@@ -9,6 +9,7 @@
 
 **Architecture et modules**
 
+- [Registre des décisions](Registre-des-décisions)
 - [Environnements techniques](Environnements-techniques)
 - [API](API)
 - [ETL](ETL)
