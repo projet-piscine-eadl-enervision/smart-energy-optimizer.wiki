@@ -41,6 +41,10 @@
 - [Qualité et sécurité de la CI](Qualité-et-sécurité-de-la-CI)
 - [Audit du dépôt](Audit-du-dépôt)
 
+**Ressources**
+
+- [Ressources](Ressources)
+
 **Rapport collectif**
 
 - [Rapport collectif](Rapport-collectif)
